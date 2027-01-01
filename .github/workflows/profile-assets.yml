@@ -52,7 +52,7 @@ jobs:
           }
 
           # --- 1. Typograssy ---
-          download_svg "https://typograssy.deno.dev/api?text=Welcome%20to%20my%20profile!%20&l0=002642&l1=0077cc&l2=44aaff&l3=88ccff&l4=bbddff&bg=000000&frame=ffffff&speed=100&comment=" "typograssy.svg"
+          download_svg "https://typograssy.kawarimidoll.deno.dev/api?text=Welcome%20to%20my%20profile!%20&l0=002642&l1=0077cc&l2=44aaff&l3=88ccff&l4=bbddff&bg=000000&frame=ffffff&speed=100&comment=" "typograssy.svg"
 
           # --- 2. Skills ---
           download_svg "https://skillicons.dev/icons?theme=dark&perline=12&i=py,pytorch,sklearn,tensorflow,django,flask,fastapi,opencv,qt,matlab,c,cpp,js,ts,threejs,react,vite,vercel,html,css,bootstrap,tailwind,latex,md,sqlite,postgres,mysql,aws,azure,gcp,windows,linux,docker,git,github,githubactions" "skills.svg"
