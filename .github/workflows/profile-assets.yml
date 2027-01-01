@@ -20,7 +20,7 @@ jobs:
           # --- 共通設定 ---
           DEST_DIR="profile-assets"
           USERNAME="Git-Yuya"
-          STATS_BASE="https://github-readme-stats-six-sepia-36.vercel.app"
+          STATS_BASE="https://github-stats-extended.vercel.app"
           THEME="theme=default&title_color=ffffff&text_color=ffffff&icon_color=ffffff&bg_color=35,473B7B,3584A7,30D2BE"
           mkdir -p "$DEST_DIR"
 
