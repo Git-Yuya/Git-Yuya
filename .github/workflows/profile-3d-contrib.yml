@@ -2,7 +2,7 @@ name: Update Profile 3D Contribution Graph
 
 on:
   schedule:
-    - cron: '0 19 * * *'  # 04:00 (JST) == 19:00 (UTC)
+    - cron: '05 15 * * *'  # 00:05 (JST) == 15:05 (UTC)
   workflow_dispatch:
 
 permissions:
