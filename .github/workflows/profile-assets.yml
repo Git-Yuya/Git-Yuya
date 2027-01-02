@@ -2,7 +2,7 @@ name: Update Profile Assets
 
 on:
   schedule:
-    - cron: '10 19 * * *'  # 04:10 (JST) == 19:10 (UTC)
+    - cron: '10 15 * * *'  # 00:10 (JST) == 15:10 (UTC)
   workflow_dispatch:
 
 permissions:
