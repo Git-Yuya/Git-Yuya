@@ -60,7 +60,7 @@ jobs:
           # --- 3. Stats & Langs & Trophy ---
           download_svg "$STATS_BASE/api?username=$USERNAME&locale=en&show_icons=true&rank_icon=github&include_all_commits=false&show=reviews,discussions_started,discussions_answered,prs_merged&number_format=long&$THEME&ring_color=ffffff&border_radius=10&line_height=25&card_width=420" "github-stats.svg"
           download_svg "$STATS_BASE/api/top-langs/?username=$USERNAME&locale=en&show_icons=true&size_weight=0.5&count_weight=0.5&langs_count=20&layout=compact&$THEME&border_radius=10&card_width=330" "top-langs.svg"
-          download_svg "https://trophygh.kolioaris.xyz/?username=$USERNAME&theme=algolia&no-bg=false&no-frame=false&column=5&row=2&margin-w=5&margin-h=5" "trophy.svg"
+          download_svg "https://trophygithubreadmelang.cybee.dpdns.org/?username=Git-Yuya&theme=algolia&no-bg=false&no-frame=false&column=5&row=2&margin-w=5&margin-h=5" "trophy.svg"
 
           # --- 4. Repo Pins ---
           PIN_BASE="$STATS_BASE/api/pin/?$THEME"
